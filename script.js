@@ -1,123 +1,305 @@
 const questions = [
+
     {
-        category: "HTML",
-        question: "&lt;button&gt; - Bu HTML kodu nə edir?",
+        category: "HTML FORMS",
+        question: "&lt;input&gt; elementində adi mətn daxil etmək üçün hansı type istifadə olunur?",
         answers: [
-            "Şəkil göstərir",
-            "Düymə yaradır",
-            "Video açır",
-            "Mətn yaradır"
+            "password",
+            "text",
+            "email",
+            "number"
         ],
         correct: 1
     },
 
     {
-        category: "HTML",
-        question: "Şəkil əlavə etmək üçün hansı element istifadə olunur?",
+        category: "HTML FORMS",
+        question: "Şifrə daxil etmək üçün hansı input tipi istifadə olunur?",
         answers: [
-            "video",
-            "image",
-            "img",
-            "picture-box"
+            "text",
+            "email",
+            "password",
+            "number"
         ],
         correct: 2
     },
 
     {
-        category: "CSS",
-        question: "CSS nə üçün istifadə olunur?",
+        category: "HTML FORMS",
+        question: "E-poçt ünvanı daxil etmək üçün hansı input tipi istifadə olunur?",
         answers: [
-            "Veb səhifənin dizaynı üçün",
-            "Database yaratmaq üçün",
-            "Server qurmaq üçün",
-            "Video montaj etmək üçün"
+            "mail",
+            "email",
+            "address",
+            "text-email"
+        ],
+        correct: 1
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "Rəqəm daxil etmək üçün hansı input tipi istifadə olunur?",
+        answers: [
+            "digit",
+            "numeric",
+            "number",
+            "integer"
+        ],
+        correct: 2
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "Bir neçə variantın eyni anda seçilməsinə imkan verən input tipi hansıdır?",
+        answers: [
+            "radio",
+            "checkbox",
+            "multiple",
+            "select"
+        ],
+        correct: 1
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "Variantlardan yalnız birini seçmək üçün hansı input tipi istifadə olunur?",
+        answers: [
+            "checkbox",
+            "radio",
+            "single",
+            "option"
+        ],
+        correct: 1
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "Form məlumatlarını göndərmək üçün hansı input tipi istifadə olunur?",
+        answers: [
+            "send",
+            "submit",
+            "post",
+            "upload"
+        ],
+        correct: 1
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "Formdakı məlumatları ilkin vəziyyətə qaytarmaq üçün hansı input tipi istifadə olunur?",
+        answers: [
+            "clear",
+            "delete",
+            "reset",
+            "remove"
+        ],
+        correct: 2
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "form elementində action atributu nəyi müəyyən edir?",
+        answers: [
+            "Formun rəngini",
+            "Məlumatların göndəriləcəyi ünvanı",
+            "Inputun tipini",
+            "Formun ölçüsünü"
+        ],
+        correct: 1
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "İstifadəçiyə rəng seçməyə imkan verən input tipi hansıdır?",
+        answers: [
+            "paint",
+            "colour",
+            "color",
+            "rgb"
+        ],
+        correct: 2
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "İl və həftə seçmək üçün hansı input tipi istifadə olunur?",
+        answers: [
+            "week",
+            "date",
+            "month",
+            "calendar"
         ],
         correct: 0
     },
 
     {
-        category: "HTML",
-        question: "Ən böyük başlıq üçün hansı element istifadə olunur?",
+        category: "HTML FORMS",
+        question: "Tarix seçmək üçün hansı input tipi istifadə olunur?",
         answers: [
-            "h6",
-            "head",
-            "title",
-            "h1"
-        ],
-        correct: 3
-    },
-
-    {
-        category: "CSS",
-        question: "Mətni qırmızı etmək üçün hansı CSS yazılır?",
-        answers: [
-            "text: red",
-            "font: red",
-            "color: red",
-            "red: text"
+            "calendar",
+            "day",
+            "date",
+            "datetime"
         ],
         correct: 2
     },
 
     {
-        category: "JavaScript",
-        question: "JavaScript əsasən nə üçün istifadə olunur?",
+        category: "HTML FORMS",
+        question: "İl və ay seçmək üçün hansı input tipi istifadə olunur?",
         answers: [
-            "Veb səhifəyə interaktivlik vermək",
-            "Yalnız şəkil yaratmaq",
-            "Yalnız rəng dəyişmək",
-            "Kompüter formatlamaq"
+            "month",
+            "date",
+            "week",
+            "calendar"
         ],
         correct: 0
     },
 
     {
-        category: "JavaScript",
-        question: "JavaScript-də dəyişən yaratmaq üçün hansı açar sözdən istifadə olunur?",
+        category: "HTML FORMS",
+        question: "Səhifə açıldıqda input sahəsinin avtomatik fokuslanması üçün hansı atribut istifadə olunur?",
         answers: [
-            "let",
-            "style",
-            "html",
-            "design"
+            "focus",
+            "autofocus",
+            "auto",
+            "selected"
         ],
-        correct: 0
+        correct: 1
     },
 
     {
-        category: "HTML",
-        question: "Link yaratmaq üçün hansı element istifadə olunur?",
+        category: "HTML FORMS",
+        question: "Sürüşdürmə çubuğu yaratmaq üçün hansı input tipi istifadə olunur?",
         answers: [
-            "link",
-            "url",
-            "a",
-            "href"
+            "slider",
+            "range",
+            "scroll",
+            "scale"
+        ],
+        correct: 1
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "Input daxilində nümunə və ya izah mətnini göstərmək üçün hansı atribut istifadə olunur?",
+        answers: [
+            "hint",
+            "placeholder",
+            "example",
+            "text"
+        ],
+        correct: 1
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "Input sahəsinə əvvəlcədən müəyyən edilmiş dəyər vermək üçün hansı atribut istifadə olunur?",
+        answers: [
+            "default",
+            "placeholder",
+            "value",
+            "text"
         ],
         correct: 2
     },
 
     {
-        category: "CSS",
-        question: "Elementi dairə formasına salmaq üçün hansı xüsusiyyət istifadə olunur?",
+        category: "HTML FORMS",
+        question: "Input sahəsinin doldurulmasını məcburi etmək üçün hansı atribut istifadə olunur?",
         answers: [
-            "border",
-            "radius",
-            "border-radius",
-            "circle"
+            "must",
+            "required",
+            "important",
+            "validate"
+        ],
+        correct: 1
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "&lt;label&gt; elementi əsasən hansı məqsədlə istifadə olunur?",
+        answers: [
+            "Form məlumatlarını göndərmək üçün",
+            "Input sahəsinə ad və ya izah vermək üçün",
+            "Şəkil göstərmək üçün",
+            "Formu sıfırlamaq üçün"
+        ],
+        correct: 1
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "label elementinin for atributu hansı atributla əlaqələndirilir?",
+        answers: [
+            "name",
+            "class",
+            "id",
+            "value"
         ],
         correct: 2
     },
 
     {
-        category: "JavaScript",
-        question: "JavaScript-də şərt yoxlamaq üçün hansı ifadədən istifadə olunur?",
+        category: "HTML FORMS",
+        question: "Radio düymələrinin eyni qrupda olması üçün hansı atributun dəyəri eyni olmalıdır?",
         answers: [
-            "if",
-            "for",
-            "style",
+            "id",
+            "value",
+            "name",
             "class"
         ],
-        correct: 0
+        correct: 2
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "Bir neçə seçimin eyni anda işarələnməsi üçün hansı input tipi daha uyğundur?",
+        answers: [
+            "radio",
+            "checkbox",
+            "range",
+            "number"
+        ],
+        correct: 1
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "Form məlumatları save.php faylına göndərilirsə, action atributunda nə yazılmalıdır?",
+        answers: [
+            "index.html",
+            "save.php",
+            "style.css",
+            "script.js"
+        ],
+        correct: 1
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "Inputun boş buraxılmasına icazə verməmək üçün hansı atribut istifadə olunur?",
+        answers: [
+            "value",
+            "required",
+            "autofocus",
+            "placeholder"
+        ],
+        correct: 1
+    },
+
+    {
+        category: "HTML FORMS",
+        question: "0-dan 100-ə qədər sürüşdürülə bilən seçim yaratmaq üçün hansı input tipi istifadə olunur?",
+        answers: [
+            "text",
+            "number",
+            "range",
+            "slider"
+        ],
+        correct: 2
     }
+
 ];
 
 
@@ -129,7 +311,8 @@ let currentQuestion = 0;
 let score = 0;
 let answered = false;
 
-let totalTime = 60;
+// 5 dəqiqə = 300 saniyə
+let totalTime = 300;
 let totalTimer;
 
 
@@ -137,50 +320,62 @@ let totalTimer;
 // HTML ELEMENTLƏRİ
 // ========================================
 
-const questionTitle = document.querySelector("h1");
+const questionTitle =
+    document.querySelector("h1");
 
-const category = document.querySelector(
-    ".question-info span:first-child"
-);
+const category =
+    document.querySelector(
+        ".question-info span:first-child"
+    );
 
-const questionNumber = document.querySelector(
-    ".question-info span:last-child"
-);
+const questionNumber =
+    document.querySelector(
+        ".question-info span:last-child"
+    );
 
-const codeBox = document.querySelector(".code-box");
+const answerButtons =
+    document.querySelectorAll(
+        ".answers button"
+    );
 
-const answerButtons = document.querySelectorAll(
-    ".answers button"
-);
+const nextButton =
+    document.querySelector(".next");
 
-const nextButton = document.querySelector(".next");
+const scoreText =
+    document.querySelector(".score");
 
-const scoreText = document.querySelector(".score");
+const progressBar =
+    document.querySelector(".progress-bar");
 
-const progressBar = document.querySelector(".progress-bar");
-
-const timerElement = document.querySelector(".timer");
+const timerElement =
+    document.querySelector(".timer");
 
 
 // ========================================
-// TIMER
+// 5 DƏQİQƏLİK TIMER
 // ========================================
 
 function startTotalTimer() {
 
     clearInterval(totalTimer);
 
-    totalTime = 60;
+    totalTime = 300;
 
-    timerElement.innerHTML = "⏱️ 01:00";
+    timerElement.innerHTML = "⏱️ 05:00";
+
     timerElement.style.color = "#22d3ee";
+
 
     totalTimer = setInterval(function () {
 
         totalTime--;
 
-        const minutes = Math.floor(totalTime / 60);
-        const seconds = totalTime % 60;
+        const minutes =
+            Math.floor(totalTime / 60);
+
+        const seconds =
+            totalTime % 60;
+
 
         timerElement.innerHTML =
             "⏱️ " +
@@ -188,15 +383,23 @@ function startTotalTimer() {
             ":" +
             String(seconds).padStart(2, "0");
 
-        if (totalTime <= 10) {
-            timerElement.style.color = "#ef4444";
+
+        // Son 30 saniyə
+        if (totalTime <= 30) {
+
+            timerElement.style.color =
+                "#ef4444";
+
         }
 
+
+        // Vaxt bitdikdə
         if (totalTime <= 0) {
 
             clearInterval(totalTimer);
 
             finishQuiz();
+
         }
 
     }, 1000);
@@ -209,45 +412,67 @@ function startTotalTimer() {
 
 function showQuestion() {
 
-    const question = questions[currentQuestion];
+    const question =
+        questions[currentQuestion];
+
 
     answered = false;
 
-    questionTitle.innerHTML = question.question;
 
-    category.innerText = question.category;
+    questionTitle.innerHTML =
+        question.question;
+
+
+    category.innerText =
+        question.category;
+
 
     questionNumber.innerText =
         `Sual ${currentQuestion + 1} / ${questions.length}`;
 
 
-    if (codeBox) {
-        codeBox.style.display = "none";
-    }
+    answerButtons.forEach(
+        function (button, index) {
+
+            button.innerHTML =
+                String.fromCharCode(65 + index) +
+                ") " +
+                question.answers[index];
 
 
-    answerButtons.forEach(function (button, index) {
-
-        button.innerText =
-            String.fromCharCode(65 + index) +
-            ") " +
-            question.answers[index];
-
-        button.style.background = "#1f2937";
-
-        button.style.borderColor = "#374151";
-
-        button.disabled = false;
-    });
+            button.style.background =
+                "#1f2937";
 
 
-    nextButton.style.display = "none";
+            button.style.borderColor =
+                "#374151";
 
 
+            button.classList.remove(
+                "correct",
+                "wrong"
+            );
+
+
+            button.disabled = false;
+
+        }
+    );
+
+
+    // Növbəti düyməsi gizli
+    nextButton.style.display =
+        "none";
+
+
+    // Progress
     const progress =
-        ((currentQuestion + 1) / questions.length) * 100;
+        ((currentQuestion + 1) /
+            questions.length) * 100;
 
-    progressBar.style.width = progress + "%";
+
+    progressBar.style.width =
+        progress + "%";
 }
 
 
@@ -255,77 +480,108 @@ function showQuestion() {
 // CAVABLAR
 // ========================================
 
-answerButtons.forEach(function (button, index) {
+answerButtons.forEach(
+    function (button, index) {
 
-    button.addEventListener("click", function () {
+        button.addEventListener(
+            "click",
+            function () {
 
-        if (answered) {
-            return;
-        }
-
-        answered = true;
-
-        const question = questions[currentQuestion];
-
-
-        if (index === question.correct) {
-
-            button.style.background = "#166534";
-
-            button.style.borderColor = "#22c55e";
-
-            score += 10;
-
-        } else {
-
-            button.style.background = "#7f1d1d";
-
-            button.style.borderColor = "#ef4444";
+                if (answered) {
+                    return;
+                }
 
 
-            answerButtons[
-                question.correct
-            ].style.background = "#166534";
-
-            answerButtons[
-                question.correct
-            ].style.borderColor = "#22c55e";
-        }
+                answered = true;
 
 
-        scoreText.innerHTML =
-            "⭐ " + score + " xal";
+                const question =
+                    questions[currentQuestion];
 
 
-        answerButtons.forEach(function (button) {
+                // Düzgün cavab
+                if (index === question.correct) {
 
-            button.disabled = true;
+                    button.classList.add(
+                        "correct"
+                    );
 
-        });
+                    score += 4;
+
+                }
+
+                // Səhv cavab
+                else {
+
+                    button.classList.add(
+                        "wrong"
+                    );
 
 
-        nextButton.style.display = "block";
-    });
-});
+                    // Düzgün cavabı göstər
+                    answerButtons[
+                        question.correct
+                    ].classList.add(
+                        "correct"
+                    );
+
+                }
+
+
+                // Xalı göstər
+                scoreText.innerHTML =
+                    "⭐ " + score + " xal";
+
+
+                // Cavabları deaktiv et
+                answerButtons.forEach(
+                    function (button) {
+
+                        button.disabled = true;
+
+                    }
+                );
+
+
+                // Növbəti düyməsini göstər
+                nextButton.style.display =
+                    "block";
+
+            }
+        );
+
+    }
+);
 
 
 // ========================================
 // NÖVBƏTİ SUAL
 // ========================================
 
-nextButton.addEventListener("click", function () {
+nextButton.addEventListener(
+    "click",
+    function () {
 
-    currentQuestion++;
+        currentQuestion++;
 
-    if (currentQuestion < questions.length) {
 
-        showQuestion();
+        if (
+            currentQuestion <
+            questions.length
+        ) {
 
-    } else {
+            showQuestion();
 
-        finishQuiz();
+        }
+
+        else {
+
+            finishQuiz();
+
+        }
+
     }
-});
+);
 
 
 // ========================================
@@ -336,22 +592,54 @@ function finishQuiz() {
 
     clearInterval(totalTimer);
 
+
     questionTitle.innerText =
         "🏆 Test tamamlandı!";
 
+
     category.innerText =
         "NƏTİCƏ";
+
 
     questionNumber.innerText =
         `${questions.length} / ${questions.length}`;
 
 
-    if (codeBox) {
-        codeBox.style.display = "none";
+    let resultMessage;
+
+
+    if (score >= 90) {
+
+        resultMessage =
+            "🏆 Möhtəşəm nəticə!";
+
+    }
+
+    else if (score >= 70) {
+
+        resultMessage =
+            "🎉 Çox yaxşı nəticə!";
+
+    }
+
+    else if (score >= 50) {
+
+        resultMessage =
+            "👍 Yaxşı nəticə!";
+
+    }
+
+    else {
+
+        resultMessage =
+            "📚 Mövzuları bir az da təkrar et!";
+
     }
 
 
-    document.querySelector(".answers").innerHTML = `
+    document.querySelector(
+        ".answers"
+    ).innerHTML = `
 
         <div style="
             grid-column: 1 / -1;
@@ -364,26 +652,33 @@ function finishQuiz() {
 
             <br><br>
 
-            ${
-                score >= 80
-                    ? "Əla nəticə!"
-                    : score >= 50
-                    ? "Yaxşı nəticə!"
-                    : "Bir az da məşq et!"
-            }
+            ${resultMessage}
+
+            <br><br>
+
+            <span style="
+                font-size: 16px;
+                color: #94a3b8;
+            ">
+                25 sual tamamlandı
+            </span>
 
         </div>
 
     `;
 
 
-    nextButton.style.display = "none";
+    nextButton.style.display =
+        "none";
+
 
     timerElement.innerHTML =
         "🏆 Test bitdi!";
 
+
     timerElement.style.color =
         "#22c55e";
+
 }
 
 
